@@ -8,6 +8,7 @@ public class Main {
         System.out.println("Outils d'électricité");
         System.out.println("1 : calculer la tension U");
         System.out.println("2 : calculer le courant I");
+        System.out.println("3 : calculer la résistance R");
         System.out.print("Votre choix : ");
         int choix = sc.nextInt();
 
@@ -27,5 +28,14 @@ public class Main {
             double R = sc.nextDouble();
             double I = U / R;
             System.out.println("I = " + I + " A");
-        }  }
+        } 
+    
+        if (choix == 3) {
+            System.out.print("Tension U (en V) : ");
+            double U = sc.nextDouble();
+            System.out.print("Courant I (en A) : ");
+            double I = sc.nextDouble();
+            double R = U / I;
+            System.out.println("R = " + R + " ohms");
+        }}
 }
