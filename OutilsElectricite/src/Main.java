@@ -9,6 +9,7 @@ public class Main {
         System.out.println("1 : calculer la tension U");
         System.out.println("2 : calculer le courant I");
         System.out.println("3 : calculer la résistance R");
+        System.out.println("4 : calculer la puissance P");
         System.out.print("Votre choix : ");
         int choix = sc.nextInt();
 
@@ -37,5 +38,15 @@ public class Main {
             double I = sc.nextDouble();
             double R = U / I;
             System.out.println("R = " + R + " ohms");
-        }}
+        }
+    
+        if (choix == 4) {
+            System.out.print("Tension U (en V) : ");
+            double U = sc.nextDouble();
+            System.out.print("Courant I (en A) : ");
+            double I = sc.nextDouble();
+            double P = U * I;
+            System.out.println("P = " + P + " W");
+        }
+    }
 }
