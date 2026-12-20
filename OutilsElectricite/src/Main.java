@@ -48,5 +48,9 @@ public class Main {
             double P = U * I;
             System.out.println("P = " + P + " W");
         }
+    
+        if (choix < 1 || choix > 4) {
+            System.out.println("Choix invalide");
+        }
     }
 }
