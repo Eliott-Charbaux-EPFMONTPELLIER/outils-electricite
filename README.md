@@ -18,5 +18,12 @@ Projet réalisé dans le cadre du TP « Utiliser GitHub pour gérer et suivre un
 - NetBeans
 - Git et GitHub
 
+## Ouvrir et exécuter le projet
+1. Télécharger ou cloner le dépôt.
+2. Ouvrir NetBeans, puis File > Open Project et choisir le dossier OutilsElectricite.
+3. Ouvrir le fichier src/Main.java.
+4. Lancer le programme avec F6 (ou le bouton Run).
+5. Suivre le menu dans la console (décimales avec une virgule).
+
 ## Auteur
 Eliott Charbaux
